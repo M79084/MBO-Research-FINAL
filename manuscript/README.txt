@@ -1,0 +1,1 @@
+These are working manuscript files prepared for the Journal of Applied Research and Technology (JART). Complete author affiliations, corresponding-author email, funding/conflict disclosures, and a public data/code URL before submission. The journal's official instructions take precedence over this working layout.

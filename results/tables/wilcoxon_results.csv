@@ -1,0 +1,11 @@
+Function,Comparison,Wins,Losses,W,P_Value,Adjusted_P,Significant
+Sphere,AH vs Hybrid,10,0,0.0,0.001953125,0.01953125,True
+Sphere,AH vs PSO,0,10,0.0,0.001953125,0.01953125,True
+Rastrigin,AH vs Hybrid,10,0,0.0,0.001953125,0.01953125,True
+Rastrigin,AH vs PSO,9,1,1.0,0.00390625,0.01953125,True
+Ackley,AH vs Hybrid,10,0,0.0,0.001953125,0.01953125,True
+Ackley,AH vs PSO,5,5,21.0,0.556640625,0.556640625,False
+Rosenbrock,AH vs Hybrid,9,1,1.0,0.00390625,0.01953125,True
+Rosenbrock,AH vs PSO,8,2,9.0,0.064453125,0.12890625,False
+Griewank,AH vs Hybrid,10,0,0.0,0.001953125,0.01953125,True
+Griewank,AH vs PSO,0,10,0.0,0.001953125,0.01953125,True

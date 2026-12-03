@@ -1,0 +1,25 @@
+{
+  "primary_benchmark": {
+    "functions": 23,
+    "algorithms": 6,
+    "seeds_per_configuration": 30,
+    "dimension": 30,
+    "population_size": 50,
+    "function_evaluations": 10000,
+    "total_runs": 4140,
+    "confidence_interval": "Percentile bootstrap CI for mean, 4000 resamples",
+    "effect_size": "Paired rank-biserial correlation, 4000 paired bootstrap resamples"
+  },
+  "supplementary_experiments": {
+    "functions": ["Sphere", "Rastrigin", "Ackley", "Rosenbrock", "Griewank"],
+    "seeds": 10,
+    "dimension": 30,
+    "population_size": 50,
+    "function_evaluations": 10000,
+    "ablation_variants": ["AH-MBO adaptive", "Fixed c1/c2", "Fixed eta", "All fixed"],
+    "eta_max_values": [0.1, 0.2, 0.3],
+    "step_decay_values": [0.9, 0.95, 0.99],
+    "diversity_checkpoints_FE": [50, 2500, 5000, 7500, 10000],
+    "scope_note": "Exploratory only; not a replacement for the 23-function, 30-seed main benchmark."
+  }
+}
